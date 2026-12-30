@@ -1,0 +1,18 @@
+.conteneur {
+width: 400px;
+border: 2px solid #333;
+padding: 10px;
+}
+.image {
+float: left; 
+width: 120px;
+height: 120px;
+margin-right: 10px;
+background-color: orange;
+}
+.texte {
+font-size: 16px;
+}
+.clear {
+clear: both;
+}
